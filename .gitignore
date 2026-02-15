@@ -1,0 +1,92 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.env.local
+service_account.json
+
+# ── Backend Data ──────────────────────────────────────────────────────────────
+backend/data/
+backend/chroma_db/
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Lock files (keep yarn.lock if using Yarn)
+frontend/package-lock.json
+
+# ── Logs & Runtime ────────────────────────────────────────────────────────────
+*.log
+*.pid
+*.seed
+*.pid.lock
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Audio / Uploads ───────────────────────────────────────────────────────────
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.webm
+uploads/
+temp/
+tmp/
+
+# ── Whisper / Model Cache ─────────────────────────────────────────────────────
+.cache/
+models/
+*.pt
+*.bin
+
+# ── OS & IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Testing & Coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.bak
+*.orig
+*.tmp
